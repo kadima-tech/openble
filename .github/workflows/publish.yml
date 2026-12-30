@@ -23,12 +23,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          # 0.13.16 (PyPI 2026-12-16T03:33:12Z). Authors remain Astral Software
-          # Inc. and OpenAI, as in 0.13.13. v10.4.2 bundles checksums through
-          # 0.13.12. require-checksums defaults to false, so this pin still
-          # installs from the Astral versions manifest.
-          # 0.13.17 (2026-12-16T21:36:08Z) is after the 2026-12-16T08:50:00Z cutoff.
-          version: "0.13.16"
+          # 0.14.0 (PyPI 2026-12-17T22:56:35Z). Authors remain Astral Software
+          # Inc. and OpenAI. v10.4.2 bundles checksums through 0.13.12.
+          # require-checksums defaults to false, so this pin still installs
+          # from the Astral versions manifest.
+          version: "0.14.0"
       - name: Resolve the package from the tag
         id: resolve
         env:
